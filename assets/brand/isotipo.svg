@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="HuellaVet">
+  <!-- Isotipo HuellaVet: cuadro morado de esquinas redondeadas con huella blanca y cruz médica (retícula 120 × 120) -->
+  <rect width="120" height="120" rx="27" fill="#686090"/>
+  <g fill="#ffffff">
+    <ellipse cx="33" cy="50" rx="9" ry="12" transform="rotate(-18 33 50)"/>
+    <ellipse cx="50" cy="38" rx="9" ry="12" transform="rotate(-6 50 38)"/>
+    <ellipse cx="70" cy="38" rx="9" ry="12" transform="rotate(6 70 38)"/>
+    <ellipse cx="87" cy="50" rx="9" ry="12" transform="rotate(18 87 50)"/>
+    <ellipse cx="60" cy="79" rx="25" ry="21"/>
+  </g>
+  <g fill="#686090">
+    <rect x="47" y="74" width="26" height="10" rx="1.5"/>
+    <rect x="55" y="66" width="10" height="26" rx="1.5"/>
+  </g>
+</svg>

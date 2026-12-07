@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" role="img" aria-label="Sin resultados">
+  <!-- Ilustración HuellaVet para listados vacíos: expediente y mascota, línea gruesa y formas simples -->
+  <rect x="10" y="6" width="200" height="132" rx="16" fill="#F4F5F8"/>
+  <circle cx="160" cy="44" r="22" fill="#DFDDEA"/>
+  <!-- Expediente -->
+  <rect x="38" y="30" width="76" height="92" rx="8" fill="#ffffff" stroke="#686090" stroke-width="4"/>
+  <rect x="60" y="22" width="32" height="14" rx="5" fill="#686090"/>
+  <rect x="52" y="52" width="48" height="5" rx="2.5" fill="#B4B1C8"/>
+  <rect x="52" y="66" width="40" height="5" rx="2.5" fill="#B4B1C8"/>
+  <rect x="52" y="80" width="44" height="5" rx="2.5" fill="#B4B1C8"/>
+  <rect x="52" y="98" width="30" height="9" rx="4.5" fill="#2DD55B"/>
+  <!-- Mascota -->
+  <path d="M128 132 V100 a28 26 0 0 1 56 0 V132 Z" fill="#ffffff" stroke="#0054E9" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M132 86 c-8 -10 -6 -24 2 -28 c6 6 9 16 8 24 Z" fill="#0054E9"/>
+  <path d="M180 86 c8 -10 6 -24 -2 -28 c-6 6 -9 16 -8 24 Z" fill="#0054E9"/>
+  <circle cx="146" cy="104" r="3.5" fill="#222428"/>
+  <circle cx="166" cy="104" r="3.5" fill="#222428"/>
+  <ellipse cx="156" cy="113" rx="4.5" ry="3.5" fill="#222428"/>
+  <path d="M150 120 q6 5 12 0" fill="none" stroke="#222428" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Estetoscopio -->
+  <path d="M30 138 q80 -14 150 -4" fill="none" stroke="#686090" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="186" cy="134" r="6" fill="#686090"/>
+</svg>
